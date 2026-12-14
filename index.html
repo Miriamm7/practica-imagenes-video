@@ -64,6 +64,21 @@ margin: 0 0 2rem;
 section { margin: 3.5rem 0; }
 section > p { max-width: 40rem; }
 img { max-width: 100%; display: block; }
+.navegacion {
+margin: 1.5rem 0 0;
+}
+.navegacion a {
+display: inline-block;
+padding: 0.65rem 1rem;
+border-radius: 0.5rem;
+background: var(--acento);
+color: #FFFFFF;
+font-weight: 700;
+text-decoration: none;
+}
+.navegacion a:hover, .navegacion a:focus-visible {
+text-decoration: underline;
+}
 /* PASO 3: imagen de cabecera */
 .imagen-cabecera {
 width: 100%;
@@ -138,6 +153,9 @@ font-size: 0.95rem;
  <img class="imagen-cabecera" src="img/cabecera.png" alt="Una trabajadora social atendiendo a una persona migrante">
 <!-- PASO 3: CABECERA =============================== FIN -->
 </div>
+<nav class="navegacion" aria-label="Navegación principal">
+<a href="graficas.html">Consultar datos y gráficas</a>
+</nav>
 </header>
 <main>
 <section id="galeria">

@@ -60,6 +60,20 @@
       font-size: 0.95rem;
     }
 
+    .page-link {
+      display: inline-block;
+      margin-top: 12px;
+      color: var(--accent);
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .page-link:hover,
+    .page-link:focus-visible {
+      text-decoration: underline;
+    }
+
     .filter-group {
       display: flex;
       align-items: center;
@@ -174,6 +188,7 @@
       <div class="title-group">
         <h1>Panel de datos anonimizados</h1>
         <p>Visualización de personas usuarias por población, situación laboral y edad</p>
+        <a class="page-link" href="index.html">← Volver al proyecto</a>
       </div>
       <div class="filter-group">
         <label for="filtroPoblacion">Filtrar población:</label>
